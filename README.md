@@ -44,3 +44,11 @@ Layered architecture consisting of:
 5. Start using `mvn spring-boot:run`.
 6. Access `http://localhost:8080`.
 
+## SonarCloud Integration
+Project's SonarCloud Link : https://sonarcloud.io/project/overview?id=prtkcse_vaadin-springboot-procurement-management
+
+Project's SonarCloud Dashboard Screenshot :
+
+<img width="859" height="471" alt="image" src="https://github.com/user-attachments/assets/dd1bcf90-efc8-4783-b3cc-9002034f83fe" />
+
+
