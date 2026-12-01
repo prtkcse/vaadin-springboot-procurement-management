@@ -1,0 +1,46 @@
+# ProcureFlow – Purchase Request & Approval Management System
+
+A business-oriented procurement management application built using **Java, Spring Boot, Vaadin Flow, Spring Data JPA, Hibernate, and MySQL**.
+
+## Overview
+
+ProcureFlow simplifies organizational procurement by providing a centralized platform for employees to submit purchase requests and managers to review, approve, or reject them.
+
+## Key Features
+
+- Purchase request creation and management
+- Interactive Vaadin Grid with search and filtering
+- Form binding and validation using Vaadin Binder
+- Manager approval and rejection workflow
+- Approval comments and timestamps
+- Procurement dashboard with expenditure metrics
+- MySQL persistence using Spring Data JPA
+- Business rule enforcement in the service layer
+
+## Technology Stack
+
+- Java 21
+- Spring Boot 3.5
+- Vaadin Flow 24
+- Spring Data JPA
+- Hibernate
+- MySQL 8
+- Maven
+
+## Architecture
+
+Layered architecture consisting of:
+1. Presentation Layer – Vaadin Flow
+2. Business Layer – Spring Services
+3. Persistence Layer – Spring Data JPA
+4. Database Layer – MySQL
+
+## Running Locally
+
+1. Install JDK 21, Maven, and MySQL.
+2. Create the `procureflow` database.
+3. Configure MySQL credentials as environment variables DB_USERNAME and DB_PASSWORD.
+4. Run `mvn clean install`.
+5. Start using `mvn spring-boot:run`.
+6. Access `http://localhost:8080`.
+
